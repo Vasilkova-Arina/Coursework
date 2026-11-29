@@ -29,23 +29,29 @@ namespace practic
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Cprav));
             this.label1 = new System.Windows.Forms.Label();
             this.tabControl1 = new System.Windows.Forms.TabControl();
             this.tabPage1 = new System.Windows.Forms.TabPage();
+            this.label8 = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
             this.txtPhone = new System.Windows.Forms.TextBox();
             this.txtName = new System.Windows.Forms.TextBox();
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
             this.tabPage2 = new System.Windows.Forms.TabPage();
+            this.label9 = new System.Windows.Forms.Label();
             this.txtCategory = new System.Windows.Forms.TextBox();
             this.label5 = new System.Windows.Forms.Label();
             this.dataGridView2 = new System.Windows.Forms.DataGridView();
             this.tabPage3 = new System.Windows.Forms.TabPage();
+            this.label10 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.txtPay = new System.Windows.Forms.TextBox();
             this.dataGridView3 = new System.Windows.Forms.DataGridView();
             this.tabPage4 = new System.Windows.Forms.TabPage();
+            this.label11 = new System.Windows.Forms.Label();
             this.txtStatus = new System.Windows.Forms.TextBox();
             this.label2 = new System.Windows.Forms.Label();
             this.dataGridView4 = new System.Windows.Forms.DataGridView();
@@ -54,12 +60,8 @@ namespace practic
             this.button1 = new System.Windows.Forms.Button();
             this.button2 = new System.Windows.Forms.Button();
             this.button3 = new System.Windows.Forms.Button();
-            this.label7 = new System.Windows.Forms.Label();
-            this.label8 = new System.Windows.Forms.Label();
-            this.label9 = new System.Windows.Forms.Label();
-            this.label10 = new System.Windows.Forms.Label();
-            this.label11 = new System.Windows.Forms.Label();
             this.label12 = new System.Windows.Forms.Label();
+            this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.tabControl1.SuspendLayout();
             this.tabPage1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
@@ -108,6 +110,24 @@ namespace practic
             this.tabPage1.Size = new System.Drawing.Size(997, 536);
             this.tabPage1.TabIndex = 0;
             this.tabPage1.Text = "Поставщики";
+            // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.Location = new System.Drawing.Point(493, 495);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(118, 31);
+            this.label8.TabIndex = 8;
+            this.label8.Text = "Телефон:";
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Location = new System.Drawing.Point(528, 451);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(80, 31);
+            this.label7.TabIndex = 7;
+            this.label7.Text = "ФИО:";
             // 
             // label6
             // 
@@ -159,6 +179,15 @@ namespace practic
             this.tabPage2.TabIndex = 1;
             this.tabPage2.Text = "Категории";
             // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.Location = new System.Drawing.Point(8, 429);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(247, 31);
+            this.label9.TabIndex = 6;
+            this.label9.Text = "Название категории:";
+            // 
             // txtCategory
             // 
             this.txtCategory.ForeColor = System.Drawing.SystemColors.InactiveCaption;
@@ -202,6 +231,15 @@ namespace practic
             this.tabPage3.TabIndex = 2;
             this.tabPage3.Text = "Метод оплаты";
             // 
+            // label10
+            // 
+            this.label10.AutoSize = true;
+            this.label10.Location = new System.Drawing.Point(8, 421);
+            this.label10.Name = "label10";
+            this.label10.Size = new System.Drawing.Size(155, 31);
+            this.label10.TabIndex = 5;
+            this.label10.Text = "Вид оплаты:";
+            // 
             // label4
             // 
             this.label4.AutoSize = true;
@@ -242,6 +280,15 @@ namespace practic
             this.tabPage4.Size = new System.Drawing.Size(997, 536);
             this.tabPage4.TabIndex = 3;
             this.tabPage4.Text = "Статус заказа";
+            // 
+            // label11
+            // 
+            this.label11.AutoSize = true;
+            this.label11.Location = new System.Drawing.Point(8, 421);
+            this.label11.Name = "label11";
+            this.label11.Size = new System.Drawing.Size(217, 31);
+            this.label11.TabIndex = 4;
+            this.label11.Text = "Название статуса:";
             // 
             // txtStatus
             // 
@@ -324,51 +371,6 @@ namespace practic
             this.button3.UseVisualStyleBackColor = false;
             this.button3.Click += new System.EventHandler(this.button3_Click);
             // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.Location = new System.Drawing.Point(528, 451);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(80, 31);
-            this.label7.TabIndex = 7;
-            this.label7.Text = "ФИО:";
-            // 
-            // label8
-            // 
-            this.label8.AutoSize = true;
-            this.label8.Location = new System.Drawing.Point(493, 495);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(118, 31);
-            this.label8.TabIndex = 8;
-            this.label8.Text = "Телефон:";
-            // 
-            // label9
-            // 
-            this.label9.AutoSize = true;
-            this.label9.Location = new System.Drawing.Point(8, 429);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(247, 31);
-            this.label9.TabIndex = 6;
-            this.label9.Text = "Название категории:";
-            // 
-            // label10
-            // 
-            this.label10.AutoSize = true;
-            this.label10.Location = new System.Drawing.Point(8, 421);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(155, 31);
-            this.label10.TabIndex = 5;
-            this.label10.Text = "Вид оплаты:";
-            // 
-            // label11
-            // 
-            this.label11.AutoSize = true;
-            this.label11.Location = new System.Drawing.Point(8, 421);
-            this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(217, 31);
-            this.label11.TabIndex = 4;
-            this.label11.Text = "Название статуса:";
-            // 
             // label12
             // 
             this.label12.AutoSize = true;
@@ -377,6 +379,12 @@ namespace practic
             this.label12.Size = new System.Drawing.Size(96, 31);
             this.label12.TabIndex = 4;
             this.label12.Text = "label12";
+            // 
+            // timer1
+            // 
+            this.timer1.Enabled = true;
+            this.timer1.Interval = 1000;
+            this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
             // 
             // Cprav
             // 
@@ -451,5 +459,6 @@ namespace practic
         private System.Windows.Forms.Label label10;
         private System.Windows.Forms.Label label11;
         private System.Windows.Forms.Label label12;
+        private System.Windows.Forms.Timer timer1;
     }
 }

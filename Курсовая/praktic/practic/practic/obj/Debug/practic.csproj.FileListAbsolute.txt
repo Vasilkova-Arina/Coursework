@@ -165,9 +165,7 @@ C:\Users\ASUS\OneDrive\Рабочий стол\4 курс\Coursework\Coursework\
 C:\Users\ASUS\OneDrive\Рабочий стол\4 курс\Coursework\Coursework\Курсовая\praktic\practic\practic\obj\Debug\practic.MenuClient.resources
 C:\Users\ASUS\OneDrive\Рабочий стол\4 курс\Coursework\Coursework\Курсовая\praktic\practic\practic\obj\Debug\practic.MenuDirector.resources
 C:\Users\ASUS\OneDrive\Рабочий стол\4 курс\Coursework\Coursework\Курсовая\praktic\practic\practic\obj\Debug\practic.MenuMened.resources
-C:\Users\ASUS\OneDrive\Рабочий стол\4 курс\Coursework\Coursework\Курсовая\praktic\practic\practic\obj\Debug\practic.OforOrder.resources
 C:\Users\ASUS\OneDrive\Рабочий стол\4 курс\Coursework\Coursework\Курсовая\praktic\practic\practic\obj\Debug\practic.Order.resources
-C:\Users\ASUS\OneDrive\Рабочий стол\4 курс\Coursework\Coursework\Курсовая\praktic\practic\practic\obj\Debug\practic.ViewProduct.resources
 C:\Users\ASUS\OneDrive\Рабочий стол\4 курс\Coursework\Coursework\Курсовая\praktic\practic\practic\obj\Debug\practic.OrderViewPr.resources
 C:\Users\ASUS\OneDrive\Рабочий стол\4 курс\Coursework\Coursework\Курсовая\praktic\practic\practic\obj\Debug\practic.PoductView.resources
 C:\Users\ASUS\OneDrive\Рабочий стол\4 курс\Coursework\Coursework\Курсовая\praktic\practic\practic\obj\Debug\practic.Product.resources

@@ -99,12 +99,6 @@
     <Compile Include="MenuMened.Designer.cs">
       <DependentUpon>MenuMened.cs</DependentUpon>
     </Compile>
-    <Compile Include="OforOrder.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="OforOrder.Designer.cs">
-      <DependentUpon>OforOrder.cs</DependentUpon>
-    </Compile>
     <Compile Include="Order.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -146,12 +140,6 @@
     <Compile Include="ViewOrder.Designer.cs">
       <DependentUpon>ViewOrder.cs</DependentUpon>
     </Compile>
-    <Compile Include="ViewProduct.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="ViewProduct.Designer.cs">
-      <DependentUpon>ViewProduct.cs</DependentUpon>
-    </Compile>
     <EmbeddedResource Include="Basket.resx">
       <DependentUpon>Basket.cs</DependentUpon>
     </EmbeddedResource>
@@ -176,14 +164,8 @@
     <EmbeddedResource Include="MenuMened.resx">
       <DependentUpon>MenuMened.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="OforOrder.resx">
-      <DependentUpon>OforOrder.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="Order.resx">
       <DependentUpon>Order.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="ViewProduct.resx">
-      <DependentUpon>ViewProduct.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="OrderViewPr.resx">
       <DependentUpon>OrderViewPr.cs</DependentUpon>

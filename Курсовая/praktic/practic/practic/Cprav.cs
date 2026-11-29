@@ -27,7 +27,7 @@ namespace practic
 
         private void Cprav_Load(object sender, EventArgs e)
         {
-            label12.Text = $"Добро пожаловать: {Session.CurrentUser.Fio} | {DateTime.Now:dd.MM.yyyy HH:mm:ss}";
+            
             LoadAllData();
 
             SetupGrid(dataGridView1, "SupplierID", new[] { "SupplierName", "Поставщик", "SupplierPhone", "Телефон" });
@@ -277,6 +277,11 @@ namespace practic
         private void tabControl1_SelectedIndexChanged(object sender, EventArgs e)
         {
             UpdateCountLabel();
+        }
+
+        private void timer1_Tick(object sender, EventArgs e)
+        {
+            label12.Text = $"Добро пожаловать: {Session.CurrentUser.Fio} | {DateTime.Now:dd.MM.yyyy HH:mm:ss}";
         }
     }
 }

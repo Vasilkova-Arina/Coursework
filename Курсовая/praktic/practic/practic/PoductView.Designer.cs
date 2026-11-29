@@ -29,71 +29,81 @@ namespace practic
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(PoductView));
             this.button1 = new System.Windows.Forms.Button();
-            this.comboBox2 = new System.Windows.Forms.ComboBox();
-            this.comboBox1 = new System.Windows.Forms.ComboBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.cmbSort = new System.Windows.Forms.ComboBox();
+            this.cmbFil = new System.Windows.Forms.ComboBox();
+            this.txtPoick = new System.Windows.Forms.TextBox();
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
             this.label1 = new System.Windows.Forms.Label();
             this.button2 = new System.Windows.Forms.Button();
             this.label3 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.timer1 = new System.Windows.Forms.Timer(this.components);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
             // button1
             // 
-            this.button1.Location = new System.Drawing.Point(888, 466);
+            this.button1.Location = new System.Drawing.Point(888, 507);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(118, 34);
+            this.button1.Size = new System.Drawing.Size(118, 38);
             this.button1.TabIndex = 11;
             this.button1.Text = "Сброс";
             this.button1.UseVisualStyleBackColor = true;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
-            // comboBox2
+            // cmbSort
             // 
-            this.comboBox2.ForeColor = System.Drawing.SystemColors.InactiveCaption;
-            this.comboBox2.FormattingEnabled = true;
-            this.comboBox2.Location = new System.Drawing.Point(594, 467);
-            this.comboBox2.Name = "comboBox2";
-            this.comboBox2.Size = new System.Drawing.Size(284, 37);
-            this.comboBox2.TabIndex = 9;
-            this.comboBox2.Text = "Сортировка";
+            this.cmbSort.ForeColor = System.Drawing.SystemColors.InactiveCaption;
+            this.cmbSort.FormattingEnabled = true;
+            this.cmbSort.Location = new System.Drawing.Point(594, 508);
+            this.cmbSort.Name = "cmbSort";
+            this.cmbSort.Size = new System.Drawing.Size(284, 37);
+            this.cmbSort.TabIndex = 9;
+            this.cmbSort.Text = "Сортировка";
+            this.cmbSort.SelectedIndexChanged += new System.EventHandler(this.cmbSort_SelectedIndexChanged);
             // 
-            // comboBox1
+            // cmbFil
             // 
-            this.comboBox1.ForeColor = System.Drawing.SystemColors.InactiveCaption;
-            this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Location = new System.Drawing.Point(304, 466);
-            this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(284, 37);
-            this.comboBox1.TabIndex = 10;
-            this.comboBox1.Text = "Фильтрация";
+            this.cmbFil.ForeColor = System.Drawing.SystemColors.InactiveCaption;
+            this.cmbFil.FormattingEnabled = true;
+            this.cmbFil.Location = new System.Drawing.Point(304, 507);
+            this.cmbFil.Name = "cmbFil";
+            this.cmbFil.Size = new System.Drawing.Size(284, 37);
+            this.cmbFil.TabIndex = 10;
+            this.cmbFil.Text = "Фильтрация";
+            this.cmbFil.SelectedIndexChanged += new System.EventHandler(this.cmbFil_SelectedIndexChanged);
             // 
-            // textBox1
+            // txtPoick
             // 
-            this.textBox1.ForeColor = System.Drawing.SystemColors.InactiveCaption;
-            this.textBox1.Location = new System.Drawing.Point(13, 466);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(285, 38);
-            this.textBox1.TabIndex = 8;
-            this.textBox1.Text = "Поиск";
+            this.txtPoick.ForeColor = System.Drawing.SystemColors.InactiveCaption;
+            this.txtPoick.Location = new System.Drawing.Point(13, 507);
+            this.txtPoick.Name = "txtPoick";
+            this.txtPoick.Size = new System.Drawing.Size(285, 38);
+            this.txtPoick.TabIndex = 8;
+            this.txtPoick.Text = "Поиск";
+            this.txtPoick.TextChanged += new System.EventHandler(this.txtPoick_TextChanged);
+            this.txtPoick.Enter += new System.EventHandler(this.txtPoick_Enter);
+            this.txtPoick.Leave += new System.EventHandler(this.txtPoick_Leave);
             // 
             // dataGridView1
             // 
             this.dataGridView1.BackgroundColor = System.Drawing.Color.White;
             this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Location = new System.Drawing.Point(1, 35);
+            this.dataGridView1.Location = new System.Drawing.Point(1, 76);
             this.dataGridView1.Name = "dataGridView1";
             this.dataGridView1.RowHeadersWidth = 51;
             this.dataGridView1.Size = new System.Drawing.Size(1005, 428);
             this.dataGridView1.TabIndex = 7;
+            this.dataGridView1.CellFormatting += new System.Windows.Forms.DataGridViewCellFormattingEventHandler(this.dataGridView1_CellFormatting);
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(433, 9);
+            this.label1.Location = new System.Drawing.Point(433, 50);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(228, 31);
             this.label1.TabIndex = 6;
@@ -121,11 +131,26 @@ namespace practic
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(8, 697);
+            this.label2.Location = new System.Drawing.Point(7, 674);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(251, 31);
             this.label2.TabIndex = 13;
             this.label2.Text = "Количество записей:";
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Location = new System.Drawing.Point(12, 9);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(82, 31);
+            this.label4.TabIndex = 15;
+            this.label4.Text = "label4";
+            // 
+            // timer1
+            // 
+            this.timer1.Enabled = true;
+            this.timer1.Interval = 1000;
+            this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
             // 
             // PoductView
             // 
@@ -133,13 +158,14 @@ namespace practic
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.ClientSize = new System.Drawing.Size(1006, 721);
+            this.Controls.Add(this.label4);
             this.Controls.Add(this.button2);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.button1);
-            this.Controls.Add(this.comboBox2);
-            this.Controls.Add(this.comboBox1);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.cmbSort);
+            this.Controls.Add(this.cmbFil);
+            this.Controls.Add(this.txtPoick);
             this.Controls.Add(this.dataGridView1);
             this.Controls.Add(this.label1);
             this.Font = new System.Drawing.Font("Times New Roman", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
@@ -160,13 +186,15 @@ namespace practic
         #endregion
 
         private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.ComboBox comboBox2;
-        private System.Windows.Forms.ComboBox comboBox1;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.ComboBox cmbSort;
+        private System.Windows.Forms.ComboBox cmbFil;
+        private System.Windows.Forms.TextBox txtPoick;
         private System.Windows.Forms.DataGridView dataGridView1;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Button button2;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Timer timer1;
     }
 }
