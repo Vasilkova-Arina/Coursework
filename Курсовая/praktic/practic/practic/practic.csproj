@@ -57,6 +57,8 @@
       <DependentUpon>Basket.cs</DependentUpon>
     </Compile>
     <Compile Include="Addapters\Connection.cs" />
+    <Compile Include="Cart.cs" />
+    <Compile Include="CartItem.cs" />
     <Compile Include="Cprav.cs">
       <SubType>Form</SubType>
     </Compile>

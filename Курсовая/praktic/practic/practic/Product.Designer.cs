@@ -58,6 +58,7 @@ namespace practic
             this.label9 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.txtCount = new System.Windows.Forms.TextBox();
+            this.button6 = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureProduct)).BeginInit();
             this.SuspendLayout();
@@ -82,6 +83,7 @@ namespace practic
             this.dataGridView1.TabIndex = 1;
             this.dataGridView1.CellContentDoubleClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentDoubleClick);
             this.dataGridView1.CellFormatting += new System.Windows.Forms.DataGridViewCellFormattingEventHandler(this.dataGridView1_CellFormatting);
+            this.dataGridView1.CellMouseClick += new System.Windows.Forms.DataGridViewCellMouseEventHandler(this.dataGridView1_CellMouseClick);
             // 
             // txtPoick
             // 
@@ -330,12 +332,23 @@ namespace practic
             this.txtCount.TextChanged += new System.EventHandler(this.txtCount_TextChanged);
             this.txtCount.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtCount_KeyPress);
             // 
+            // button6
+            // 
+            this.button6.Location = new System.Drawing.Point(521, 614);
+            this.button6.Name = "button6";
+            this.button6.Size = new System.Drawing.Size(473, 39);
+            this.button6.TabIndex = 21;
+            this.button6.Text = "Перейти в корзину";
+            this.button6.UseVisualStyleBackColor = true;
+            this.button6.Click += new System.EventHandler(this.button6_Click);
+            // 
             // Product
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(14F, 29F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.ClientSize = new System.Drawing.Size(1006, 721);
+            this.Controls.Add(this.button6);
             this.Controls.Add(this.txtCount);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.label9);
@@ -407,5 +420,6 @@ namespace practic
         private System.Windows.Forms.Label label9;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.TextBox txtCount;
+        private System.Windows.Forms.Button button6;
     }
 }

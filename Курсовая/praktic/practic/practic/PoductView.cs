@@ -36,6 +36,14 @@ namespace practic
 
         private void PoductView_Load(object sender, EventArgs e)
         {
+            if (Session.CurrentUser.UserRole == 4 | Session.CurrentUser.UserRole == 3)
+            {
+                otchet.Visible = true;
+            }
+            else
+            {
+                otchet.Visible = false;
+            }
             LoadData();
         }
         private void SetupGrid()
@@ -162,7 +170,7 @@ namespace practic
             label2.Text = "Количество записей: " + dataGridView1.Rows.Count.ToString();
 
             PaginationHelper pager = new PaginationHelper(dataGridView1, this, 10);
-            pager.Draw(800, 600);
+            pager.Draw(10, 600);
         }
         private void LoadFilters()
         {

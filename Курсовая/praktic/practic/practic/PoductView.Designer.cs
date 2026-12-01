@@ -42,6 +42,7 @@ namespace practic
             this.label2 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.timer1 = new System.Windows.Forms.Timer(this.components);
+            this.otchet = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -152,12 +153,22 @@ namespace practic
             this.timer1.Interval = 1000;
             this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
             // 
+            // otchet
+            // 
+            this.otchet.Location = new System.Drawing.Point(790, 602);
+            this.otchet.Name = "otchet";
+            this.otchet.Size = new System.Drawing.Size(204, 51);
+            this.otchet.TabIndex = 16;
+            this.otchet.Text = "Отчет";
+            this.otchet.UseVisualStyleBackColor = true;
+            // 
             // PoductView
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(14F, 29F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.ClientSize = new System.Drawing.Size(1006, 721);
+            this.Controls.Add(this.otchet);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.button2);
             this.Controls.Add(this.label3);
@@ -196,5 +207,6 @@ namespace practic
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Timer timer1;
+        private System.Windows.Forms.Button otchet;
     }
 }

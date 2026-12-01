@@ -236,7 +236,7 @@ namespace practic
             this.BeginInvoke(new Action(() =>
             {
                 PaginationHelper pager = new PaginationHelper(dataGridView1, this, 10);
-                pager.Draw(800, 600);
+                pager.Draw(800, 550);
             }));
         }
         private void LoadFilters()
@@ -385,7 +385,7 @@ namespace practic
             txtDecription.Text = "";
             txtPrice.Text = "";
 
-            newSelectedPhotoPath = null; 
+            newSelectedPhotoPath = null;
             oldPhotoName = "glysh.jpg";
 
             currentOrderId = 0;
@@ -420,7 +420,7 @@ namespace practic
                         pictureProduct.Image = Image.FromFile(glyshPath);
                         pictureProduct.SizeMode = PictureBoxSizeMode.Zoom;
                     }
-                    newSelectedPhotoPath = null; 
+                    newSelectedPhotoPath = null;
                 }
             }
         }
@@ -508,8 +508,8 @@ namespace practic
             txtPrice.Text = row.Cells["ProductSale"].Value.ToString();
             txtCount.Text = row.Cells["ProductCount"].Value.ToString();
 
-            cmbCategory.Text = row.Cells["CategoryName"].Value.ToString(); 
-            cmbSallery.Text = row.Cells["SupplierName"].Value.ToString();  
+            cmbCategory.Text = row.Cells["CategoryName"].Value.ToString();
+            cmbSallery.Text = row.Cells["SupplierName"].Value.ToString();
 
             DataRowView dataRow = row.DataBoundItem as DataRowView;
             if (dataRow != null)
@@ -576,7 +576,7 @@ namespace practic
 
             if (!isRussian && !isEnglish && !isSpace && !isHyphen)
             {
-                e.Handled = true; 
+                e.Handled = true;
             }
         }
 
@@ -590,7 +590,7 @@ namespace practic
 
             if (!isRussian && !isSpace && !isHyphen)
             {
-                e.Handled = true; 
+                e.Handled = true;
             }
         }
 
@@ -598,7 +598,7 @@ namespace practic
         {
             if (!char.IsDigit(e.KeyChar) && !char.IsControl(e.KeyChar))
             {
-                e.Handled = true; 
+                e.Handled = true;
             }
         }
 
@@ -621,6 +621,57 @@ namespace practic
             }
 
             e.Handled = true;
+        }
+
+        private void dataGridView1_CellMouseClick(object sender, DataGridViewCellMouseEventArgs e)
+        {
+            if (e.Button == MouseButtons.Right && e.RowIndex >= 0)
+            {
+                dataGridView1.ClearSelection();
+                dataGridView1.Rows[e.RowIndex].Selected = true;
+
+                DataGridViewRow row = dataGridView1.Rows[e.RowIndex];
+                DataRowView dataRow = row.DataBoundItem as DataRowView;
+
+                if (dataRow != null)
+                {
+                    string productName = dataRow["ProductName"].ToString();
+                    DialogResult result = MessageBox.Show(
+                        $"Добавить товар \"{productName}\" в корзину?",
+                        "Корзина",
+                        MessageBoxButtons.YesNo,
+                        MessageBoxIcon.Question);
+
+                    if (result == DialogResult.Yes)
+                    {
+                        var existingItem = Cart.Items.Find(x => x.ProductID.ToString() == dataRow["ProductID"].ToString());
+
+                        if (existingItem != null)
+                        {
+                            existingItem.Count++;
+                        }
+                        else
+                        {
+                            Cart.Items.Add(new CartItem
+                            {
+                                ProductID = Convert.ToInt32(dataRow["ProductID"]),
+                                ProductName = productName,
+                                Price = Convert.ToDouble(dataRow["ProductSale"]),
+                                CategoryName = dataRow["CategoryName"].ToString(),
+                                Count = 1 
+                            });
+                        }
+                        MessageBox.Show("Товар добавлен в корзину!", "Успех", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    }
+                }
+            }
+        }
+        private void button6_Click(object sender, EventArgs e)
+        {
+            this.Hide();
+            Basket basket = new Basket();
+            basket.ShowDialog();
+            
         }
     }
 }

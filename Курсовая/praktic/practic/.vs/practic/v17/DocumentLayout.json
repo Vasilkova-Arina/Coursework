@@ -3,36 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\coursework\\coursework\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\poductview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|solutionrelative:practic\\poductview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\coursework\\coursework\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\basket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|solutionrelative:practic\\basket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\coursework\\coursework\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\basket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|solutionrelative:practic\\basket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\coursework\\coursework\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|solutionrelative:practic\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\coursework\\coursework\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\poductview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|solutionrelative:practic\\poductview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\coursework\\coursework\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|solutionrelative:practic\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\coursework\\coursework\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|solutionrelative:practic\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\coursework\\coursework\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\orderviewpr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|solutionrelative:practic\\orderviewpr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|c:\\users\\asus\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\coursework\\coursework\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\orderviewpr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|solutionrelative:practic\\orderviewpr.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|solutionrelative:practic\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{60241B7D-36B6-4278-8418-9A5F2C779227}|practic\\practic.csproj|solutionrelative:practic\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,115 +30,74 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "PoductView.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\PoductView.cs",
-              "RelativeDocumentMoniker": "practic\\PoductView.cs",
-              "ToolTip": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\PoductView.cs",
-              "RelativeToolTip": "practic\\PoductView.cs",
-              "ViewState": "AgIAAJcAAAAAAAAAAAASwKQAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T10:52:05.736Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PoductView.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\PoductView.cs",
-              "RelativeDocumentMoniker": "practic\\PoductView.cs",
-              "ToolTip": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\PoductView.cs [Design]",
-              "RelativeToolTip": "practic\\PoductView.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T10:27:14.998Z",
-              "IsPinned": true,
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Product.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\Product.cs",
-              "RelativeDocumentMoniker": "practic\\Product.cs",
-              "ToolTip": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\Product.cs",
-              "RelativeToolTip": "practic\\Product.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAACIAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T10:50:11.292Z",
-              "IsPinned": true,
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Product.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\Product.cs",
-              "RelativeDocumentMoniker": "practic\\Product.cs",
-              "ToolTip": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\Product.cs [Design]",
-              "RelativeToolTip": "practic\\Product.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T11:53:18.812Z",
-              "IsPinned": true,
-              "EditorCaption": " [Design]"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "OrderViewPr.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\OrderViewPr.cs",
-              "RelativeDocumentMoniker": "practic\\OrderViewPr.cs",
-              "ToolTip": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\OrderViewPr.cs",
-              "RelativeToolTip": "practic\\OrderViewPr.cs",
-              "ViewState": "AgIAADUAAAAAAAAAAAApwNcAAAAMAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\CartItem.cs",
+              "RelativeDocumentMoniker": "practic\\CartItem.cs",
+              "ToolTip": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\CartItem.cs",
+              "RelativeToolTip": "practic\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T10:29:31.909Z",
+              "WhenOpened": "2026-12-01T07:34:46.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\Product.cs",
+              "RelativeDocumentMoniker": "practic\\Product.cs",
+              "ToolTip": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\Product.cs",
+              "RelativeToolTip": "practic\\Product.cs",
+              "ViewState": "AgIAAHkBAAAAAAAAAAD4v4gBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T06:40:05.008Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "OrderViewPr.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\OrderViewPr.cs",
-              "RelativeDocumentMoniker": "practic\\OrderViewPr.cs",
-              "ToolTip": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\OrderViewPr.cs [Design]",
-              "RelativeToolTip": "practic\\OrderViewPr.cs [Design]",
+              "Title": "Product.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\Product.cs",
+              "RelativeDocumentMoniker": "practic\\Product.cs",
+              "ToolTip": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\Product.cs [Design]",
+              "RelativeToolTip": "practic\\Product.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T10:27:21.213Z",
+              "WhenOpened": "2026-12-01T06:38:07.807Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Order.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\Order.cs",
-              "RelativeDocumentMoniker": "practic\\Order.cs",
-              "ToolTip": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\Order.cs [Design]",
-              "RelativeToolTip": "practic\\Order.cs [Design]",
+              "DocumentIndex": 1,
+              "Title": "Basket.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\Basket.cs",
+              "RelativeDocumentMoniker": "practic\\Basket.cs",
+              "ToolTip": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\Basket.cs",
+              "RelativeToolTip": "practic\\Basket.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAuwJYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T11:53:20.393Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Order.cs",
-              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\Order.cs",
-              "RelativeDocumentMoniker": "practic\\Order.cs",
-              "ToolTip": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\Order.cs",
-              "RelativeToolTip": "practic\\Order.cs",
-              "ViewState": "AgIAAE8AAAAAAAAAAAAawGwAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T11:53:22.844Z",
+              "WhenOpened": "2026-12-01T06:20:39.474Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Basket.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\Basket.cs",
+              "RelativeDocumentMoniker": "practic\\Basket.cs",
+              "ToolTip": "C:\\Users\\ASUS\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\4 \u043A\u0443\u0440\u0441\\Coursework\\Coursework\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F\\praktic\\practic\\practic\\Basket.cs [Design]",
+              "RelativeToolTip": "practic\\Basket.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T06:19:56.66Z",
+              "EditorCaption": " [Design]"
             }
           ]
         }

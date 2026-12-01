@@ -13,20 +13,6 @@ namespace practic
 {
     public partial class OrderViewPr : Form
     {
-        //private string cmdStr =
-        //@"SELECT 
-        //     p.PaymentID,
-        //     pr.ProductName,
-        //     p.PaymentCountProduct,
-        //     CONCAT(u.UserFirstName, ' ', u.UserName, ' ', u.UserThreeName) AS FIO,
-        //     mp.MethodPaymentName,
-        //     p.PaymentSumma,
-        //     st.StatusName
-        //FROM Payment p
-        //JOIN Product pr       ON pr.ProductID       = p.PaymentProduct
-        //JOIN User u           ON u.UserID           = p.PaymentUser
-        //JOIN MethodPayment mp ON mp.MethodPaymentID = p.PaymentMethod
-        //JOIN Status st        ON st.StatusID        = p.PaymentStatus;";
         public OrderViewPr()
         {
             InitializeComponent();
@@ -41,6 +27,15 @@ namespace practic
 
         private void OrderViewPr_Load(object sender, EventArgs e)
         {
+
+            if (Session.CurrentUser.UserRole == 4)
+            {
+                otchet.Visible = true;
+            }
+            else
+            {
+                otchet.Visible = false;
+            }
             LoadData();
         }
         private void SetupGrid()
